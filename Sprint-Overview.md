@@ -8,7 +8,7 @@ Grafikus
 
 ## Sprint Burndown Chart
 
-<img width="1635" height="500" alt="image" src="https://github.com/user-attachments/assets/56dd0863-b4fd-4e77-ad73-195eac49d80a" />
+<img width="1635" height="400" alt="image" src="https://github.com/user-attachments/assets/56dd0863-b4fd-4e77-ad73-195eac49d80a" />
 
 # Sprint 2
 
