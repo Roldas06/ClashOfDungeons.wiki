@@ -50,12 +50,12 @@ Pirmajame sprinte atliktos užduotys buvo už mažiausią taškų kiekį, o antr
 
 # Sprint 4
 ## Ketvirtojo sprinto esminiai įvykiai:
-*
-*
-*
-*
-*
-*
+* Levelio pabaigos durys
+* Surinktų raktų bei tolimos atakos, skuodimo grafinė sąsąja.
+* Golemas bosas  
+* Pradinis lygis ir žaidimo pamokymas jame.
+* Pagalbos meniu galutinis išpildymas. 
+* Pirmojo lygio galutinis išpildymas
 
 ## Sprint tasks
 <img width="1400" height="500" alt="image" src="https://github.com/user-attachments/assets/e7d2d08f-8e61-4083-8872-b5dfc8704436" />
@@ -65,6 +65,14 @@ Pirmajame sprinte atliktos užduotys buvo už mažiausią taškų kiekį, o antr
 
 
 # Sprint 5
+## Penktojo sprinto esminiai įvykiai:
+* Antrasis lygis.
+* Golemo boso antra fazė ir patobulinimai.
+* Skeletonai lankininkai priešai.
+* Trečiasis lygis.
+* Judėjimas ant ledo. 
+* Žaidėjo ,,mažai gyvybių" efektas.
+* Pagrindinio meniu tobulinimai. 
 ## Sprint tasks
 <img width="1400" height="500" alt="image" src="https://github.com/user-attachments/assets/c1c1d9ed-9183-405a-a190-9bca802ea15c" />
 
