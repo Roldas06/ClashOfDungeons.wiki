@@ -29,8 +29,8 @@ An outdoor level set above ground.
 
 ## ❄️ Level 3
 A frozen ice cave level.
-- Icy cave environment with multiple platforms
-- Skeletons and other enemies throughout
+- Slippery ice surfaces make movement more challenging
+- Careful platforming required to avoid falling
 - Collect keys to unlock the Boss Level
 
 ---
