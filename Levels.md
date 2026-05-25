@@ -1,6 +1,6 @@
 # Levels
 
-## 📖 Tutorial
+##  Tutorial
 The first level introducing basic game mechanics.
 - Learn movement, jumping and dashing
 - Introduction to combat
@@ -8,7 +8,7 @@ The first level introducing basic game mechanics.
 
 ---
 
-## 🕳️ Level 1
+##  Level 1
 A dark underground cave level.
 - Complex cave layout with multiple paths
 - Lava hazards at the bottom
@@ -18,7 +18,7 @@ A dark underground cave level.
 
 ---
 
-## 🌅 Level 2
+##  Level 2
 An outdoor level set above ground.
 - Open platforming sections
 - More challenging enemy encounters
@@ -27,7 +27,7 @@ An outdoor level set above ground.
 
 ---
 
-## ❄️ Level 3
+##  Level 3
 A frozen ice cave level.
 - Slippery ice surfaces make movement more challenging
 - Careful platforming required to avoid falling
@@ -35,7 +35,7 @@ A frozen ice cave level.
 
 ---
 
-## 💀 Boss Level
+##  Boss Level
 A dark enclosed arena where the final boss awaits.
 - Fight the powerful Golem Boss
 - Limited space to maneuver
