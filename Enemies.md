@@ -5,7 +5,7 @@ A flying enemy that chases the player when nearby.
 - **HP:** Low
 - **Attack:** Deals damage on contact
 - **Behavior:** Wanders randomly, chases player within range
-
+### Header3
 ---
 
 ## 🕷️ Spider
