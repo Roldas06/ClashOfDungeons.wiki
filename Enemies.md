@@ -1,11 +1,10 @@
 # Enemies
-👌🥶
+
 ## 🦇 Bat
 A flying enemy that chases the player when nearby.
-- **HP:** Low
+- **HP:** Medium
 - **Attack:** Deals damage on contact
-- **Behavior:** Wanders randomly, chases player within range
-### Header3
+- **Behavior:** Wanders randomly, starts chasing the player if the player gets close.
 ---
 
 ## 🕷️ Spider
