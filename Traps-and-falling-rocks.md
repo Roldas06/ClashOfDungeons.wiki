@@ -1,8 +1,6 @@
 # Clash of Dungeons - Trap Mechanics
 
 ## Falling Rock Traps
-
-**Description:**
 Falling rock traps are hidden in the ceiling and activate when the player comes close to their trigger area.
 
 **Behavior:**
@@ -28,3 +26,15 @@ The floors of the environment are not safe as lethal spike traps linger around t
 * Carefully navigate around spike-infested areas
 * Use precise platforming to avoid touching spikes
 
+## Lava pit trap
+**Behavior:**
+
+* The pit is easily visible and emits particles.
+* When the player enters the pit, it takes 
+
+
+## Gameplay Impact:
+
+* Forces the player to stay aware of the environment.
+* Encourages slow and careful movement in cave-like levels.
+* Punishes rushing through the level.
