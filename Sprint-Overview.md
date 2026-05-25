@@ -41,4 +41,10 @@ Grafikus
 ## Sprint Burndown Chart
 <img width="1653" height="300" alt="image" src="https://github.com/user-attachments/assets/d0201fb0-0122-42b1-b930-67c1598be98c" />
 
+# Projekto Retrospektyva
+## Kas gerai sekėsi?
+
+## Kas blogai sekėsi?
+
+## Kaip tobulinti?
 VISO PROJEKTO RETROSPEKTYVA(KAIP PATOBULEJOM, KAS PASITEISINO) ? 
