@@ -27,5 +27,7 @@ Renaldas Popovas: https://github.com/cyenara
 Haroldas Montvila https://github.com/Roldas06
 Enrikas Lekešys: https://github.com/Enrikas258
 
-#Used technologies
+# Technologies used
+* Godot 4.6.1 game engine
+* GDScript 
 
