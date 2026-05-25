@@ -35,5 +35,4 @@ Lava pits are spread throughout the level to create an unique parkour challenge.
 **Gameplay Impact:**
 
 * Forces the player to stay aware of the environment.
-* Encourages slow and careful movement in cave-like levels.
-* Punishes rushing through the level.
+* Encourages precise movement.
