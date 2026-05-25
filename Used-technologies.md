@@ -1,3 +1,3 @@
 # Technologies used
-* GODOT 4.6.1
+* Godot 4.6.1 game engine
 * GDScript 
