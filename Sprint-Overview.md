@@ -1,6 +1,4 @@
-Datas surasyti
-Pagrindines funkcijas naujas
-Grafikus
+Sprintų užduočių kiekio diagrama:
 # Velocity Report
 <img width="1688" height="400" alt="image" src="https://github.com/user-attachments/assets/01ba2573-6dd3-4535-97fc-5c7e4c59bba8" />
 
@@ -44,17 +42,22 @@ Grafikus
 # Projekto Retrospektyva
 ## Kas gerai sekėsi?
 * Projekto idėjos apibrėžimas
-* Užduočių įgyvendinimas
-* Komunikacija
+* Užduočių ir planų įgyvendinimas 
+* Nuolatinė komunikacija
 
-## Kas blogai sekėsi?
-* Užduočių apsibrėžimas ir įvertinimas
-* Laiko planavimas
+## Kas galėjo sektis geriau?
+* Laiko planavimas atliekant užduotis.
+* Laiko planavimas susitikimams.
 
-## Kaip tobulinti?
-* Sudaryti darbo grafikus ir terminus
-* Prieš pradedant sprintą daryt stand up'us
-* Iš anksto apsibrėžti reikalingas užduotis ir detaliai jas apsirašyti
+## Ties kuo patobulėjime projekto metu?
+* Patobulėjime užduočių pasiskirstyme.
+* Patobulėjo komandinis darbas.
+* Patobulėjome aprašant užduotis ir iškeliant reikalavimus.
 
+## Ką naujo išmokome?
+* Projekto valdymas.
+* Platformos "Jira" naudojimas.
+* Platformos "GitHub" naudojimas.
+* Žaidimų kūrimo įgudžiai.
+* Patirtis su "Godot" žaidimo varikliu.
 
-VISO PROJEKTO RETROSPEKTYVA(KAIP PATOBULEJOM, KAS PASITEISINO) ? 
