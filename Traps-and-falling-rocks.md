@@ -2,35 +2,29 @@
 
 ## Falling Rock Traps
 
-Massive boulders hang precariously from the ceiling, suspended by ancient chains long corroded by time. Without warning, they plummet from above with crushing force.
+** Description: **
+Falling rock traps are hidden in the ceiling and activate when the player comes close to their trigger area.
 
-**Mechanics:**
-- One hit from a falling rock deals a lot of damage
-- Multiple rocks may fall in sequence across different areas
-- No safe zones—only constant vigilance and quick reflexes
+** Behavior: **
 
-**Strategy:**
-- Stay aware of the skies—look up frequently
-- Move unpredictably to avoid falling rocks
-- Don't linger in open areas for too long
+* The trap remains hardly visible  until activated.
+* When the player enters a detection zone, the rock drops downward.
+* The rock deals 1.5 hearts of damage on hit.
 
+## Gameplay Impact:
+
+* Forces the player to stay aware of the environment.
+* Encourages slow and careful movement in cave-like levels.
+* Punishes rushing through the level.
 
 ## Spike Traps
-
-The dungeon walls and floors are lined with razor-sharp spikes, corroded iron points jutting from every surface. Some emerge from the ground, deadly and unforgiving.
+The floors of the environment are not safe as lethal spike traps linger around the map.
 
 **Mechanics:**
-- Contact with any spike deals fatal damage instantly
-- Floor spikes emerge from the ground in certain areas
-- Wall spikes line corridors and barriers
-- Spikes are permanent hazards—they don't retract
-- One touch means instant death
+* Contact with any spike deals fatal damage instantly
+* Spikes are permanent hazards—they don't retract
 
 **Strategy:**
-- Carefully navigate around spike-infested areas
-- Use precise platforming to avoid touching spikes
-- Patience and precision are essential when surrounded by spikes
+* Carefully navigate around spike-infested areas
+* Use precise platforming to avoid touching spikes
 
-
-
-Each level introduces new combinations of these hazards, forcing you to master avoidance and precision to survive.
