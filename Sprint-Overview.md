@@ -2,7 +2,7 @@ Datas surasyti
 Pagrindines funkcijas naujas
 Grafikus
 # Velocity Report
-<img width="1688" height="500" alt="image" src="https://github.com/user-attachments/assets/01ba2573-6dd3-4535-97fc-5c7e4c59bba8" />
+<img width="1688" height="400" alt="image" src="https://github.com/user-attachments/assets/01ba2573-6dd3-4535-97fc-5c7e4c59bba8" />
 
 # Sprint 1 
 ## Sprint tasks
