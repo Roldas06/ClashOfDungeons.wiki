@@ -14,11 +14,11 @@ When you collect all three keys and reach the final point of this strange world,
 
 # Team members
 Project Lead - Roldas06
-Žygimantas Mikaila: https://github.com/Zygiz
-Martynas Pocius: https://github.com/Markinum
-Renaldas Popovas: https://github.com/cyenara
-Haroldas Montvila https://github.com/Roldas06
-Enrikas Lekešys: https://github.com/Enrikas258
+* Žygimantas Mikaila: https://github.com/Zygiz
+* Martynas Pocius: https://github.com/Markinum
+* Renaldas Popovas: https://github.com/cyenara
+* Haroldas Montvila https://github.com/Roldas06
+* Enrikas Lekešys: https://github.com/Enrikas258
 
 # Technologies used
 * Godot 4.6.1 game engine
