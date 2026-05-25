@@ -26,11 +26,17 @@ Grafikus
 
 # Sprint 4
 ## Sprint tasks
+<img width="1400" height="500" alt="image" src="https://github.com/user-attachments/assets/e7d2d08f-8e61-4083-8872-b5dfc8704436" />
 
 ## Sprint Burndown Chart
+<img width="1632" height="400" alt="image" src="https://github.com/user-attachments/assets/6dfc9d6e-f7b3-4637-97e6-a560f9138a2c" />
+
+
 # Sprint 5
 ## Sprint tasks
+<img width="1400" height="500" alt="image" src="https://github.com/user-attachments/assets/c1c1d9ed-9183-405a-a190-9bca802ea15c" />
 
 ## Sprint Burndown Chart
+<img width="1653" height="400" alt="image" src="https://github.com/user-attachments/assets/d0201fb0-0122-42b1-b930-67c1598be98c" />
 
 VISO PROJEKTO RETROSPEKTYVA(KAIP PATOBULEJOM, KAS PASITEISINO) ? 
