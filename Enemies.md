@@ -12,7 +12,7 @@ A flying enemy that chases the player when nearby.
 A ground enemy that patrols platforms.
 - **HP:** Low
 - **Attack:** Deals damage on contact
-- **Behavior:** Patrols back and forth, turns at walls and edges
+- **Behavior:** Patrols back and forth
 
 ---
 
