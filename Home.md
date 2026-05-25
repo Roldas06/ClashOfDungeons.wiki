@@ -18,3 +18,14 @@ You awake in this strange world with no prior knowledge. The only hope you have 
 ## The Final Battle
 
 When you collect all three keys and reach the final point of this strange world, your story is not over. There awaits a massive boss that seeks to end your life. Beat it or let it beat you.
+
+# Team members
+Project Lead - Roldas06
+Žygimantas Mikaila: https://github.com/Zygiz
+Martynas Pocius: https://github.com/Markinum
+Renaldas Popovas: https://github.com/cyenara
+Haroldas Montvila https://github.com/Roldas06
+Enrikas Lekešys: https://github.com/Enrikas258
+
+#Used technologies
+
