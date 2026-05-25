@@ -2,10 +2,10 @@
 
 ## Falling Rock Traps
 
-** Description: **
+**Description:**
 Falling rock traps are hidden in the ceiling and activate when the player comes close to their trigger area.
 
-** Behavior: **
+**Behavior:**
 
 * The trap remains hardly visible  until activated.
 * When the player enters a detection zone, the rock drops downward.
