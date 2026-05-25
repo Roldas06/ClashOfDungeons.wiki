@@ -14,8 +14,19 @@ Grafikus
 ## Sprint tasks
 <img width="1400" height="500" alt="image" src="https://github.com/user-attachments/assets/992ac8f6-cbd1-48a7-8cce-ce07edc20f17" />
 
+## Sprint Burndown Chart
+<img width="1636" height="400" alt="image" src="https://github.com/user-attachments/assets/838d4242-1c6f-4ac5-8326-9ec7dc96bf0a" />
+
 # Sprint 3
+## Sprint tasks
+
+## Sprint Burndown Chart
 
 # Sprint 4
+## Sprint tasks
 
+## Sprint Burndown Chart
 # Sprint 5
+## Sprint tasks
+
+## Sprint Burndown Chart
