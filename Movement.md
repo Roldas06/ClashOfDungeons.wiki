@@ -1,7 +1,7 @@
 # Movement
 
 ## Basic Movement
-- Move left and right using **A/D** or **Arrow Keys**
+- Move left and right using **A/D**
 - The player accelerates and decelerates smoothly
 
 ---
@@ -14,7 +14,7 @@
 ---
 
 ## Dash
-- Press **Shift** to dash in the current movement direction
+- Press **Q** to dash in the current movement direction
 - Dash makes the player briefly invincible
 - Has a cooldown before it can be used again
 - If standing still, dash goes in the direction the player is facing
