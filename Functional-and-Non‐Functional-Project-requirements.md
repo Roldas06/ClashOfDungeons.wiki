@@ -32,3 +32,21 @@
 ## User Interface and Menus
 * The pause menu stops gameplay.
 * There is a controls/help screen.
+
+# Non-Functional Requirements
+
+## Performance
+* The system must load the main menu within 3 seconds.
+* The game should maintain at least 60 FPS on target hardware.
+## Usability
+* The user interface must be easy to understand without prior instructions.
+* Controls should be similar to ones that are familiar with most people.
+## Reliability
+* The system must not crash during normal gameplay.
+* The game should handle invalid user input without failing.
+## Compatibility
+* The game must run on Windows 10 or newer.
+* The application should support keyboard and mouse usage.
+## Scalability
+* The system should support adding new levels without reworking the core engine.
+
