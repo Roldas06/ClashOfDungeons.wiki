@@ -27,10 +27,9 @@ An outdoor level set above ground.
 
 ---
 
-## 🌊 Level 3
-A water-themed level with icy cave environment.
-- Underwater sections with unique movement
-- Multi-level cave layout with platforms
+## ❄️ Level 3
+A frozen ice cave level.
+- Icy cave environment with multiple platforms
 - Skeletons and other enemies throughout
 - Collect keys to unlock the Boss Level
 
