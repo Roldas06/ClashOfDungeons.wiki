@@ -8,28 +8,28 @@ Grafikus
 
 ## Sprint Burndown Chart
 
-<img width="1635" height="400" alt="image" src="https://github.com/user-attachments/assets/56dd0863-b4fd-4e77-ad73-195eac49d80a" />
+<img width="1635" height="300" alt="image" src="https://github.com/user-attachments/assets/56dd0863-b4fd-4e77-ad73-195eac49d80a" />
 
 # Sprint 2
 ## Sprint tasks
 <img width="1400" height="500" alt="image" src="https://github.com/user-attachments/assets/992ac8f6-cbd1-48a7-8cce-ce07edc20f17" />
 
 ## Sprint Burndown Chart
-<img width="1636" height="400" alt="image" src="https://github.com/user-attachments/assets/838d4242-1c6f-4ac5-8326-9ec7dc96bf0a" />
+<img width="1636" height="300" alt="image" src="https://github.com/user-attachments/assets/838d4242-1c6f-4ac5-8326-9ec7dc96bf0a" />
 
 # Sprint 3
 ## Sprint tasks
 <img width="1400" height="500" alt="image" src="https://github.com/user-attachments/assets/7803cbe0-8924-49be-85d2-29d5f784f0ae" />
 
 ## Sprint Burndown Chart
-<img width="1632" height="400" alt="image" src="https://github.com/user-attachments/assets/df0b29e1-0d8c-451f-9012-857a6533b571" />
+<img width="1632" height="300" alt="image" src="https://github.com/user-attachments/assets/df0b29e1-0d8c-451f-9012-857a6533b571" />
 
 # Sprint 4
 ## Sprint tasks
 <img width="1400" height="500" alt="image" src="https://github.com/user-attachments/assets/e7d2d08f-8e61-4083-8872-b5dfc8704436" />
 
 ## Sprint Burndown Chart
-<img width="1632" height="400" alt="image" src="https://github.com/user-attachments/assets/6dfc9d6e-f7b3-4637-97e6-a560f9138a2c" />
+<img width="1632" height="300" alt="image" src="https://github.com/user-attachments/assets/6dfc9d6e-f7b3-4637-97e6-a560f9138a2c" />
 
 
 # Sprint 5
@@ -37,6 +37,6 @@ Grafikus
 <img width="1400" height="500" alt="image" src="https://github.com/user-attachments/assets/c1c1d9ed-9183-405a-a190-9bca802ea15c" />
 
 ## Sprint Burndown Chart
-<img width="1653" height="400" alt="image" src="https://github.com/user-attachments/assets/d0201fb0-0122-42b1-b930-67c1598be98c" />
+<img width="1653" height="300" alt="image" src="https://github.com/user-attachments/assets/d0201fb0-0122-42b1-b930-67c1598be98c" />
 
 VISO PROJEKTO RETROSPEKTYVA(KAIP PATOBULEJOM, KAS PASITEISINO) ? 
