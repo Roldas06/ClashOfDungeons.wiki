@@ -1,8 +1,8 @@
 # Functional Requirements
 ## Player Mechanics
-** The player can move left and right.
-** The player can jump.
-** The player can attack.
+* The player can move left and right. ** 
+* The player can jump. **
+** The player can attack. **
 ** The player has a health (HP) system.
 ** The player dies when HP reaches zero.
 ## Enemies
