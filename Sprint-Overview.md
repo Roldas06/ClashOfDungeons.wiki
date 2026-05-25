@@ -5,6 +5,13 @@ Sprintų užduočių kiekio diagrama:
 Pirmajame sprinte atliktos užduotys buvo už mažiausią taškų kiekį, o antrąjį - už didžiausią. Tačiau tai ne itin atspindi padarytą projekto dalį, kadangi iš pradžių bandėme surasti tinkamą užduočių vertinimo sistemą ir tinkamą užduočių kiekį vienam sprintui. Vėlesniuose sprintuose tai sėkmingai darėme, apsibrėždami tikslą: 50 taškų. Tolimesniuose sprintuose pavyko padaryti visas išsikeltas užduotis.
 
 # Sprint 1 
+## Pirmo sprinto metu įvykę pakeitimai:
+* Sukurtas projekto failas "Godot" platformoje bei projekto repozitorija "GitHub" platformoje.
+* Sukurtas žaidime esantis pagrindinis žaidėjas.
+* Sukurtas paprastas žaidėjo judėjimas.
+* Sukurta žaidėjo gyvybių sistema.
+* Sukurtas meniu prototipas.
+* Sukurtas minimalus žemėlapis ir jo elementai: platformos, žalą darantys elementai, sienos.
 ## Sprint tasks
 <img width="1400" height="500" alt="image" src="https://github.com/user-attachments/assets/c80317f2-b466-4009-ac71-2de1857697cf" />
 
