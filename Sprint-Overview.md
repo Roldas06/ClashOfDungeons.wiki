@@ -30,3 +30,5 @@ Grafikus
 ## Sprint tasks
 
 ## Sprint Burndown Chart
+
+VISO PROJEKTO RETROSPEKTYVA(KAIP PATOBULEJOM, KAS PASITEISINO) ? 
