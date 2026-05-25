@@ -1,6 +1,7 @@
-Datas surasyti
-Pagrindines funkcijas naujas
-Grafikus
+* Datas surasyti
+* Pagrindines funkcijas naujas
+* Grafikus (burndown ir velocity)
+* Task pointus
 
 # Sprint 1 
 
@@ -11,3 +12,5 @@ Grafikus
 # Sprint 4
 
 # Sprint 5
+
+* Gale surasyti paskutinio sprinto retrospektyva
