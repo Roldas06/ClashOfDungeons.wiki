@@ -14,23 +14,6 @@ The sorcerer's curse has animated the dungeons themselves. Spikes emerge from wa
 
 You awaken in the depths with no memory of how you arrived. Your only hope: find the three hidden keys scattered across the treacherous dungeon levels, survive the relentless onslaught of traps and enemies, and reach the Gate of Liberation before the darkness consumes you completely.
 
-## The Levels
-
-### Level 1: The Shattered Halls
-Your journey begins in the upper catacombs. These halls are partially collapsed, with unstable platforms and lurking creatures. The first key awaits somewhere in this forsaken place.
-
-### Level 2: The Abyss
-Descending deeper, you enter a vast underground cavern. The air grows cold. Spikes line the walls. This is where the dungeon's true horrors begin.
-
-### Level 3: The Keeper's Chamber
-In the heart of the catacombs lies an ancient chamber. The second key rests here, guarded by the dungeon's most dangerous inhabitants.
-
-### Level 4: The Corrupted Sanctum
-The lower reaches are twisted by dark magic. Reality itself seems warped. Few survive this far.
-
-### Level 5: The Gate of Salvation
-At the deepest point of the catacombs stands the final gate. With all three keys in hand, you can break the seal and escape. But the dungeon's final guardian waits...
-
 ## Gameplay Philosophy
 
 **Precision**: Every jump matters. Every platform is a test of skill.  
@@ -38,8 +21,16 @@ At the deepest point of the catacombs stands the final gate. With all three keys
 **Courage**: The dungeon preys on fear. Only the brave will survive.  
 **Exploration**: The keys are hidden. The path to victory is not straightforward.
 
+## The Final Battle
+
+When you collect all three keys and reach the deepest point of the catacombs, the **Gate of Liberation** awaits. But you are not alone. The dungeon's ancient guardian—a twisted creature born from centuries of dark magic—emerges to stop you.
+
+This is no ordinary enemy. It is the manifestation of the sorcerer's curse itself, twisted into a horrifying form that commands the very dungeon around it. Spikes, platforms, and darkness become weapons in its arsenal.
+
+Defeat the guardian. Break its hold. Escape to the surface. Or fall into darkness forever.
+
 ## Victory
 
-Should you collect all three keys and reach the Gate of Liberation, the seal breaks. Light floods the catacombs for the first time in centuries. You escape to the surface, forever changed by your descent into darkness.
+Should you survive the final battle and unlock the gate, light floods the catacombs for the first time in centuries. You escape to the surface, forever changed by your descent into darkness.
 
 But legends whisper of other dungeons... other gates... other trials waiting in the world above.
