@@ -43,8 +43,16 @@ Grafikus
 
 # Projekto Retrospektyva
 ## Kas gerai sekėsi?
+* Projekto idėjos apibrėžimas
+* Užduočių įgyvendinimas
+* Komunikacija
 
 ## Kas blogai sekėsi?
+* Užduočių apsibrėžimas ir įvertinimas
+* Laiko planavimas
 
 ## Kaip tobulinti?
+* Sudaryti darbo grafikus ir terminus
+* Prieš pradedant sprintą daryt stand up'us
+* Iš anksto apsibrėžti reikalingas užduotis ir detaliai jas apsirašyti
 VISO PROJEKTO RETROSPEKTYVA(KAIP PATOBULEJOM, KAS PASITEISINO) ? 
