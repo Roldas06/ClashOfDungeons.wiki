@@ -22,8 +22,17 @@ A dark underground cave level.
 An outdoor level set above ground.
 - Open platforming sections
 - More challenging enemy encounters
-- Collect keys to unlock the boss level
+- Collect keys to unlock the next level
 - Watch out for gaps and falls
+
+---
+
+## 🌊 Level 3
+A water-themed level with icy cave environment.
+- Underwater sections with unique movement
+- Multi-level cave layout with platforms
+- Skeletons and other enemies throughout
+- Collect keys to unlock the Boss Level
 
 ---
 
