@@ -1,13 +1,13 @@
 # Enemies
 
-## 🦇 Bat
+##  Bat
 A flying enemy that chases the player when nearby.
 - **HP:** Medium
 - **Attack:** Deals damage on contact
 - **Behavior:** Wanders randomly, starts chasing the player if the player gets close.
 ---
 
-## 🕷️ Spider
+##  Spider
 A ground enemy that patrols platforms.
 - **HP:** Low
 - **Attack:** Deals damage on contact
@@ -15,7 +15,7 @@ A ground enemy that patrols platforms.
 
 ---
 
-## 💀 Skeleton
+##  Skeleton
 A ranged enemy that shoots arrows.
 - **HP:** Medium
 - **Attack:** Shoots arrows toward the player
@@ -23,7 +23,7 @@ A ranged enemy that shoots arrows.
 
 ---
 
-## 🪨 Golem Boss
+##  Golem Boss
 A powerful boss enemy with two phases.
 - **HP:** High
 - **Attack 1:** Melee slam with shockwave
