@@ -2,7 +2,7 @@ Sprintų užduočių kiekio diagrama:
 # Velocity Report
 <img width="1688" height="400" alt="image" src="https://github.com/user-attachments/assets/01ba2573-6dd3-4535-97fc-5c7e4c59bba8" />
 
-Pirmajame sprinte atliktos užduotys buvo už mažiausią taškų kiekį, o antrąjį - už didžiausią. Tačiau tai ne itin atspindi padarytą projekto dalį, kadangi iš pradžių bandėme surasti tinkamą užduočių vertinimo sistemą ir tinkamą užduočių kiekį vienam sprintui. Vėlesniuose sprintuose tai sėkmingai darėme, apsibrėždami tikslą: 50 taškų.
+Pirmajame sprinte atliktos užduotys buvo už mažiausią taškų kiekį, o antrąjį - už didžiausią. Tačiau tai ne itin atspindi padarytą projekto dalį, kadangi iš pradžių bandėme surasti tinkamą užduočių vertinimo sistemą ir tinkamą užduočių kiekį vienam sprintui. Vėlesniuose sprintuose tai sėkmingai darėme, apsibrėždami tikslą: 50 taškų. Tolimesniuose sprintuose pavyko padaryti visas išsikeltas užduotis.
 
 # Sprint 1 
 ## Sprint tasks
