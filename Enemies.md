@@ -1,5 +1,5 @@
 # Enemies
-👌
+👌🥶
 ## 🦇 Bat
 A flying enemy that chases the player when nearby.
 - **HP:** Low
