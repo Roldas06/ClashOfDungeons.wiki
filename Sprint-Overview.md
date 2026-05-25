@@ -5,7 +5,7 @@ Sprintų užduočių kiekio diagrama:
 Pirmajame sprinte atliktos užduotys buvo už mažiausią taškų kiekį, o antrąjį - už didžiausią. Tačiau tai ne itin atspindi padarytą projekto dalį, kadangi iš pradžių bandėme surasti tinkamą užduočių vertinimo sistemą ir tinkamą užduočių kiekį vienam sprintui. Vėlesniuose sprintuose tai sėkmingai darėme, apsibrėždami tikslą: 50 taškų. Tolimesniuose sprintuose pavyko padaryti visas išsikeltas užduotis.
 
 # Sprint 1 
-## Pirmo sprinto metu įvykę pakeitimai:
+## Pirmojo sprinto esminiai įvykiai:
 * Sukurtas projekto failas "Godot" platformoje bei projekto repozitorija "GitHub" platformoje.
 * Sukurtas žaidime esantis pagrindinis žaidėjas.
 * Sukurtas paprastas žaidėjo judėjimas.
@@ -20,6 +20,14 @@ Pirmajame sprinte atliktos užduotys buvo už mažiausią taškų kiekį, o antr
 <img width="1635" height="300" alt="image" src="https://github.com/user-attachments/assets/56dd0863-b4fd-4e77-ad73-195eac49d80a" />
 
 # Sprint 2
+## Antrojo sprinto esminiai įvykiai:
+* Sukurtas pirmasis priešas - į šonus judantis voras.
+* Į žaidimą pridėti pirmieji garsai.
+* Pridėtas žalos indikatorius.
+* Pridėta lava, judančios platformos. 
+* Pridėtas skuodimo judėjimas. 
+* Pakeistas žaidėjas ir jo animacijos.
+* Žaidėjo galimybė atakuoti iš toli ir arti. 
 ## Sprint tasks
 <img width="1400" height="500" alt="image" src="https://github.com/user-attachments/assets/992ac8f6-cbd1-48a7-8cce-ce07edc20f17" />
 
@@ -27,6 +35,13 @@ Pirmajame sprinte atliktos užduotys buvo už mažiausią taškų kiekį, o antr
 <img width="1636" height="300" alt="image" src="https://github.com/user-attachments/assets/838d4242-1c6f-4ac5-8326-9ec7dc96bf0a" />
 
 # Sprint 3
+## Trečiojo sprinto esminiai įvykiai:
+* Raktų sistema.
+* Antrasis priešas - šikšnosparnis.
+* Pauzės meniu.
+* Krentantys akmenys.
+* Žaidėjo mirties animacija.
+* Daugiau garsą skleidžiančių objektų.
 ## Sprint tasks
 <img width="1400" height="500" alt="image" src="https://github.com/user-attachments/assets/7803cbe0-8924-49be-85d2-29d5f784f0ae" />
 
@@ -34,6 +49,14 @@ Pirmajame sprinte atliktos užduotys buvo už mažiausią taškų kiekį, o antr
 <img width="1632" height="300" alt="image" src="https://github.com/user-attachments/assets/df0b29e1-0d8c-451f-9012-857a6533b571" />
 
 # Sprint 4
+## Ketvirtojo sprinto esminiai įvykiai:
+*
+*
+*
+*
+*
+*
+
 ## Sprint tasks
 <img width="1400" height="500" alt="image" src="https://github.com/user-attachments/assets/e7d2d08f-8e61-4083-8872-b5dfc8704436" />
 
