@@ -55,4 +55,6 @@ Grafikus
 * Sudaryti darbo grafikus ir terminus
 * Prieš pradedant sprintą daryt stand up'us
 * Iš anksto apsibrėžti reikalingas užduotis ir detaliai jas apsirašyti
+
+
 VISO PROJEKTO RETROSPEKTYVA(KAIP PATOBULEJOM, KAS PASITEISINO) ? 
