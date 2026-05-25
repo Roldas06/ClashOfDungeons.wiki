@@ -1,4 +1,8 @@
-# Sprint 1
+Datas surasyti
+Pagrindines funkcijas naujas
+Grafikus
+
+# Sprint 1 
 
 # Sprint 2
 
